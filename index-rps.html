@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./images/favicon.svg.png" type="image/svg+xml" />
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="/HTML/js/rps/style-rps.css">
+  </head>
+  <body>
+    <p class="title">Rock Paper Scissors</p>
+    <button
+    class="bstyle rps-rock"
+    >
+      ✊
+    </button>
+    <button
+    class="bstyle rps-paper"
+    >
+      🖐
+    </button>
+
+    <button
+    class="bstyle rps-scissors"
+    >
+      ✌
+    </button>
+
+    <p class="resultview"></p>
+
+    <p class="movesview"></p>
+
+    <p class="scoreview"></p>
+
+    <button
+      onclick="
+    score.wins = 0
+    score.losses = 0
+    score.ties = 0
+    localStorage.removeItem('score')
+    scoreupdate()
+    "
+    id="reset"
+    >
+      Reset
+    </button>
+    <button onclick="
+    autoplay();
+    "
+    class="auto">
+      Auto play
+    </button>
+
+    <script src="/HTML/js/rps/rps.js"></script>
+  </body>
+</html>
